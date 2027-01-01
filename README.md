@@ -65,12 +65,14 @@ I enjoy creating projects that solve everyday problems, such as school managemen
 
 | Nama Project | Type Project | Stats Project | Public Links |
 |---|---|---|---|
-| OSIS Smk Bina Informatika Web | Website | 🟢 Completed (_Online_) | [osissmkbi](https://osissmkbi.com) |
-| Coveita - News Web | Website | 🟢 Completed (_Online_) | [coveita](https://coveita.my.id) |
-| Todap - Website Todolist | Website | 🟢 Completed (_Online_) | [todap](https://todap-adz.vercel.app/) |
-| Pofin - Website Simulasi Deposito Bank | Website | 🟣 Completed (_Down_) | [pofin.my.id](https://pofin.my.id) |
-| Laundray - Website Cuci Pakaian | Website | 🟡 On Progress | on progress |
-| BI Channel SMK BI - Compro Website | Website | 🟡 On Progress | on progress |
+| OSIS Smk Bina Informatika Web | Website | 🟢 Completed | [osissmkbi](https://osissmkbi.com) |
+| Coveita - News Web | Website | 🟢 Completed | [coveita](https://coveita.my.id) |
+| Todap - Website Todolist | Website | 🟢 Completed | [todap](https://todap-adz.vercel.app/) |
+| Pofin - Website Simulasi Deposito Bank | Website | 🟢 Completed | [pofin.my.id](https://pofin.my.id) |
+| Docs Maupar - Website Dokumentasi Maupar | Website | 🟢 Completed | [docs.maupar](https://docsmaupar.vercel.app/) |
+| Maupar - Sistem Management Parkir Apartemen | Website | 🟢 Completed | on deployment |
+| Laundray - Website Cuci Pakaian | Website | 🟢 Completed | on deployment |
+| BI Channel SMK BI - Compro Website | Website | 🟢 Completed | on deployment |
 | Nexative - Compro Website | Website | 🟡 On requires development | requires development |
 | Biwal - Sistem Jadwal Sekolah | Website | 🔵 Review Stage | on review |
 | Albadi Carwash - Sistem Kasir, Transaksi | Website | 🔵 Review Stage | Private Project |
